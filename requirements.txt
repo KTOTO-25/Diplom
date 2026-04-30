@@ -1,0 +1,4 @@
+requests
+mistralai
+python-dotenv
+gTTS
